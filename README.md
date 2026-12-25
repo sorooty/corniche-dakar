@@ -152,6 +152,7 @@ Puis ouvrir http://localhost:8000. Un double-clic sur `index.html` ne marche pas
 - `public/` : le jeu
 - `outils/` : conversion d'OpenStreetMap et du relief vers `public/data`, tests
 - `docs/images/` : les images de cette page
+- `CONTRIBUTING.md` : le détail des fichiers, les tests et comment participer
 
 ## La suite
 
