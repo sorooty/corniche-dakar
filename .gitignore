@@ -1,0 +1,12 @@
+node_modules/
+__pycache__/
+outils/raw/
+.vercel/
+.DS_Store
+Thumbs.db
+
+# Documents de développement : sur l'ordinateur seulement
+/dev/
+/CLAUDE.md
+/CLAUDE.local.md
+/.claude/

@@ -1,0 +1,29 @@
+Corniche Dakar
+Copyright (c) 2026 Sensey (Sorooty). Tous droits réservés.
+
+Le code est visible pour que chacun puisse le lire, apprendre et contribuer.
+
+Sans demander, vous pouvez :
+- jouer au jeu et partager son adresse ;
+- lire le code ;
+- copier le dépôt et le modifier chez vous, pour essayer ou pour proposer
+  une contribution à ce projet.
+
+Sans accord écrit de l'auteur, vous ne pouvez pas :
+- publier ou héberger le jeu ou une version modifiée ;
+- le vendre ou en faire un usage commercial ;
+- reprendre ses éléments (voitures, monuments, décors, images, textes)
+  dans un autre projet.
+
+Contributions : en proposant une modification, vous confirmez en avoir les
+droits et vous autorisez l'auteur à l'utiliser, la modifier et la publier
+dans Corniche Dakar, gratuitement et sans limite de durée.
+
+Éléments de tiers, qui gardent leur propre licence :
+- Three.js (public/vendor) : licence MIT, Copyright Three.js Authors.
+- Données cartographiques (public/data) : (c) OpenStreetMap contributors,
+  Open Database License (ODbL), https://www.openstreetmap.org/copyright
+- Relief : AWS Terrain Tiles, données SRTM.
+Les droits réservés ci-dessus ne s'appliquent pas à ces éléments.
+
+Le jeu est fourni tel quel, sans garantie.
